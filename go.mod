@@ -1,0 +1,8 @@
+module github.com/Hacinsl/byytAPI
+
+go 1.26.4
+
+require (
+	github.com/Hacinsl/httpUtils v0.1.1
+	github.com/google/uuid v1.6.0
+)
