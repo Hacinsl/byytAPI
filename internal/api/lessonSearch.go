@@ -152,11 +152,11 @@ type RequiredPeriodInfo struct {
 
 // CourseInfo 课程基本信息（同一门课的多个教学班共享）
 type CourseInfo struct {
-	Code              string `json:"code"`              // 课程代码，如 "CS1102"
-	Credits           int    `json:"credits"`           // 学分
-	NameZh            string `json:"nameZh"`            // 课程名称
-	ID                int    `json:"id"`                // 课程 ID
-	HasCourseSyllabus bool   `json:"hasCourseSyllabus"` // 是否有课程大纲
+	Code              string    `json:"code"` // 课程代码，如 "CS1102"
+	Credits           FlexFloat `json:"credits"`
+	NameZh            string    `json:"nameZh"`            // 课程名称
+	ID                int       `json:"id"`                // 课程 ID
+	HasCourseSyllabus bool      `json:"hasCourseSyllabus"` // 是否有课程大纲
 }
 
 // TeacherAssignment 教师分工
